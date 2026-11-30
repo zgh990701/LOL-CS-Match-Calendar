@@ -122,7 +122,6 @@
 - [Hanwha Life Esports](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/2883.ics)
 - [Invictus Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/411.ics)
 - [Karmine Corp](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/134078.ics)
-- [LOS](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/133796.ics)
 - [LYON](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/136066.ics)
 - [T1](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/126061.ics)
 - [Top Esports](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/126059.ics)
