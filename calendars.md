@@ -119,7 +119,6 @@
 - [Bilibili Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/1566.ics)
 - [Dplus KIA](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/132531.ics)
 - [Gen.G](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/2882.ics)
-- [Hanwha Life Esports](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/2883.ics)
 - [Invictus Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/411.ics)
 - [Karmine Corp](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/134078.ics)
 - [LYON](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/136066.ics)
