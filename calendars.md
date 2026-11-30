@@ -9,7 +9,6 @@
 
 ### 按赛事订阅
 
-- [PGL Masters · Bucharest 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11118.ics)
 - [IEM · Beijing 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11136.ics)
 - [BLAST Rivals · Fall 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11137.ics)
 - [ESL Challenger League · Europe Cup #10 season 52 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11171.ics)
