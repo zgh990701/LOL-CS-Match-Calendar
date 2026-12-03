@@ -18,7 +18,7 @@
 - [PGL · Cluj-Napoca: Open Qualifier 1 2027](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11198.ics)
 - [ESL Challenger League · Europe Cup #12 season 52 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11203.ics)
 - [PGL · Cluj-Napoca: Open Qualifier 2 2027](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11207.ics)
-- [ESL Challenger League · Oceania Cup#4 season 52 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11253.ics)
+- [ESL Challenger League · Oceania Cup #4 season 52 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11253.ics)
 - [ESL Challenger League · South America Cup #4 season 52 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11254.ics)
 - [ESL Challenger League · Asia Cup #4 season 52 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11255.ics)
 - [ESL Challenger League · North America Cup #4 season 52 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/cs2/11256.ics)
