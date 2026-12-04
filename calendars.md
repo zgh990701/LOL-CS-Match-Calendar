@@ -187,7 +187,6 @@
 - [GIANTX](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/134068.ics)
 - [Invictus Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/411.ics)
 - [Karmine Corp](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/134078.ics)
-- [LYON](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/136066.ics)
 - [Movistar KOI](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/126536.ics)
 - [Natus Vincere](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/137057.ics)
 - [Shifters](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/137726.ics)
