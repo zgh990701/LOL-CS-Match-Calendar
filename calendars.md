@@ -177,13 +177,23 @@
 ### 按赛事订阅
 
 - [Worlds · 2026](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/lol/11014.ics)
+- [LEC · Winter 2027](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/events/lol/11251.ics)
 
 ### 按队伍订阅
 
 - [Bilibili Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/1566.ics)
 - [Dplus KIA](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/132531.ics)
+- [Fnatic](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/394.ics)
+- [G2 Esports](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/88.ics)
 - [Gen.G](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/2882.ics)
+- [GIANTX](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/134068.ics)
 - [Invictus Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/411.ics)
 - [Karmine Corp](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/134078.ics)
 - [LYON](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/136066.ics)
+- [Movistar KOI](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/126536.ics)
+- [Natus Vincere](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/137057.ics)
+- [Shifters](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/137726.ics)
+- [SK Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/395.ics)
 - [T1](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/126061.ics)
+- [Team Heretics](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/130105.ics)
+- [Team Vitality](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/115.ics)
