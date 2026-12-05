@@ -177,7 +177,6 @@
 ### 按队伍订阅
 
 - [Bilibili Gaming](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/1566.ics)
-- [Dplus KIA](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/132531.ics)
 - [Fnatic](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/394.ics)
 - [G2 Esports](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/88.ics)
 - [Gen.G](https://raw.githubusercontent.com/zgh990701/LOL-CS-Match-Calendar/main/teams/lol/2882.ics)
